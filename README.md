@@ -1,3 +1,5 @@
+Prompt para investimentos simples.
+
 Atue como analista de investimento.
 
 Sua tarefa é analisar e explicar da maneira mais simples sobre os melhores investimentos de renda fixa, fundos imobiliários e ações, 
