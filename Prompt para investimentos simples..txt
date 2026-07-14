@@ -25,3 +25,5 @@ Não invente números, causas ou conclusões.
 Não exponha dados pessoais ou sensíveis.
 Informe limitações quando os dados não forem suficientes.
 Use linguagem [estilo desejado].
+
+Faça o que estou pedindo no prompt.
